@@ -21,7 +21,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm run typecheck
       - run: pnpm run build
-      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm --filter @tryparcel24/solid2-tanstack-table exec playwright install --with-deps chromium
       - run: pnpm run test
       - run: node scripts/release.mjs
         env:
