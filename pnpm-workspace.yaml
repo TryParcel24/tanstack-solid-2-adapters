@@ -1,0 +1,9 @@
+packages:
+  - "packages/*"
+
+# An unmet peer fails the install, so nothing built for Solid 1 (a solid-js ^1
+# peer) can enter the tree beside Solid 2.
+strictPeerDependencies: true
+
+# One version of each Solid package: every range in the tree resolves to the
+# one stable release the lockfile holds.

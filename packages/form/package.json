@@ -1,0 +1,40 @@
+{
+  "name": "@tryparcel24/solid2-tanstack-form",
+  "version": "0.1.0",
+  "description": "Headless TanStack Form v1 adapter for Solid 2: @tanstack/form-core with Solid 2 reactivity. A stand-in for @tanstack/solid-form until it supports Solid 2.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build && effect-tsgo tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "effect-tsgo tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@solidjs/web": "2.0.4",
+    "@tanstack/form-core": "1.33.6",
+    "solid-js": "2.0.4"
+  },
+  "devDependencies": {
+    "@effect/tsgo": "0.73.4",
+    "@playwright/test": "1.65.1",
+    "@solidjs/testing-library": "1.0.0-rc.2",
+    "@solidjs/vite-plugin": "3.0.1",
+    "@solidjs/web": "2.0.4",
+    "@tanstack/form-core": "1.33.6",
+    "@types/node": "26.6.10",
+    "@vitest/browser-playwright": "5.1.2",
+    "solid-js": "2.0.4",
+    "typescript": "5.9.3",
+    "vite": "8.3.8",
+    "vitest": "5.1.2"
+  }
+}
